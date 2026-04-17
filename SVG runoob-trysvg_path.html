@@ -1,28 +1,54 @@
-  <!-- V3完整路径：对号+尾部斜线 -->
-<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-  <!-- 完整路径：对号+尾部斜线 -->
-  <path d="M20,60
-           L35,75
-           L70,30
-		   L54,51
-		   
-		   L48.8,58
-		   
-		   L32,42
-		   L40,50
-		   L50,60
-		   L60,70
-  
-           L30,40" 
-        stroke="#2E7D32" 
-        stroke-width="4" 
-        fill="none"
-        stroke-linecap="round"
-        stroke-linejoin="round"/>
-        <!-- 版本号 -->
-         <text x="100" y="90" class="version-text">版本 v1.0.0</text>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>SVG 版本示例</title>
+<style>
+  /* 容器限制宽度为页面一半 */
+  .svg-container {
+    width: 50vw; /* 视口宽度的一半 */
+    max-width: 400px; /* 最大宽度限制，防止过大 */
+    margin: 20px auto; /* 居中 */
+  }
+  svg {
+    width: 100%; /* 充满容器宽度 */
+    height: auto; /* 高度自适应 */
+    display: block;
+  }
+  /* 版本号样式 */
+  .version-text {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #2E7D32;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
 
-         <!-- 版本号更醒目 -->
-         <rect x="90" y="75" width="70" height="20" fill="#E8F5E9" rx="4" ry="4"/>
-         <text x="100" y="90" class="version-text">版本 v1.0.0</text>
-</svg>
+<div class="svg-container">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" >
+    <!-- 对号路径 -->
+    <path d="M20,60
+             L35,75
+             L70,30
+             L54,51
+             L48.8,58
+             L32,42
+             L40,50
+             L50,60
+             L60,70
+             L30,40" 
+          stroke="#2E7D32" 
+          stroke-width="4" 
+          fill="none"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+  </svg>
+  <div class="version-text">版本 v1.0.0</div>
+</div>
+
+</body>
+</html>
